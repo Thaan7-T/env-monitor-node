@@ -12,6 +12,8 @@ Listings/
 *.d
 *.o
 *.axf
+*.uvgui.*
+*.uvopt
 
 # 系统文件
 Thumbs.db
