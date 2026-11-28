@@ -1,0 +1,21 @@
+# Keil C51 编译产物
+Objects/
+Listings/
+*.uvguix.*
+*.bak
+*.__i
+*.lnp
+*.map
+*.lst
+*.hex
+*.crf
+*.d
+*.o
+*.axf
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 编辑器
+.vscode/
